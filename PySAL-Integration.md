@@ -1,0 +1,1 @@
+Here we keep notes about developing PySAL Processing scripts.
