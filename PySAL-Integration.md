@@ -9,12 +9,12 @@ Scripts implemented so far:
 
 **Implementation details to consider**
 
-* how to structure the PySAL toolbox?
-* abstract the contiguity builder to work with OGR/QGIS data sources --> already work in progress
-* write weights to text file for reuse
+* How to structure the PySAL toolbox?
+* Abstract the contiguity builder to work with OGR/QGIS data sources --> already work in progress
+* Write weights to text file for reuse
 
 **Testing**
 
 The aim is to write tests which should reproduce the results presented in the [PySAL tutorials](https://pysal.readthedocs.org/en/latest/users/tutorials/autocorrelation.html#moran-s-i).
 
-We are currently trying to get [a first unit test for the Moran's script](https://github.com/anitagraser/QGIS-Processing-tools/blob/master/test/test_morans.py) working
+We are currently trying to get [a first unit test for the Moran's script](https://github.com/anitagraser/QGIS-Processing-tools/blob/master/test/test_morans.py) working.
