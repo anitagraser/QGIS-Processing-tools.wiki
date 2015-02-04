@@ -7,7 +7,14 @@ Scripts implemented so far:
 * [Moran’s I Global Autocorrelation Statistic for rates](https://github.com/anitagraser/QGIS-Processing-tools/blob/master/2.6/scripts/morans_rate.py) - [pysal.esda.moran.Moran_Rate](http://pysal.readthedocs.org/en/v1.8/library/esda/moran.html#pysal.esda.moran.Moran_Rate)
 * [Local Moran's for rates](https://github.com/anitagraser/QGIS-Processing-tools/blob/master/2.6/scripts/local_morans_rate.py) - [pysal.esda.moran.Moran_Local_Rate](http://pysal.readthedocs.org/en/v1.8/library/esda/moran.html#pysal.esda.moran.Moran_Local_Rate)
 
-Implementation details to consider
+**Implementation details to consider**
 
+* how to structure the PySAL toolbox?
 * abstract the contiguity builder to work with OGR/QGIS data sources --> already work in progress
 * write weights to text file for reuse
+
+**Testing**
+
+The aim is to write tests which should reproduce the results presented in the [PySAL tutorials](https://pysal.readthedocs.org/en/latest/users/tutorials/autocorrelation.html#moran-s-i).
+
+Wwe are currently trying to get [a first unit test for the Moran's script](https://github.com/anitagraser/QGIS-Processing-tools/blob/master/test/test_morans.py) working
