@@ -1,5 +1,7 @@
 Here we keep notes about developing PySAL Processing scripts.
 
+As a proof of concept and to get to know both systems, we are currently writing scripts which add PySAL functionality to Processing. In the future, it might be more convenient to create a dedicated PySAL provider with all relevant tools.
+
 Scripts implemented so far:
 
 * [Moran’s I Global Autocorrelation Statistic](https://github.com/anitagraser/QGIS-Processing-tools/blob/master/2.6/scripts/morans.py) - [pysal.esda.moran.Moran](http://pysal.readthedocs.org/en/v1.8/library/esda/moran.html#esda-moran-moran-s-i-measures-of-spatial-autocorrelation)
