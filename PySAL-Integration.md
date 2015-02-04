@@ -11,6 +11,7 @@ Scripts implemented so far:
 
 * How to structure the PySAL toolbox?
 * Abstract the contiguity builder to work with OGR/QGIS data sources --> already work in progress
+* Output handling: Output can be spatial layer (--> load in QGIS) or numeric results (--> show as HTML in results viewer?)
 * Write weights to text file for reuse
 
 **Testing**
