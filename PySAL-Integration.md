@@ -11,7 +11,7 @@ Scripts implemented so far:
 
 * How to structure the PySAL toolbox? - Similar to structure of other providers, e.g.
 
-![GDAL/OGR](https://www.dropbox.com/s/f92s31ytrprgt8u/gdal.png).
+![GDAL/OGR](https://underdark.files.wordpress.com/2015/02/gdal.png).
 
 * Abstract the contiguity builder to work with OGR/QGIS data sources --> already work in progress
 * Output handling: Output can be spatial layer (--> load in QGIS) or numeric results (--> show as HTML in results viewer?)
