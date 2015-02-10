@@ -22,4 +22,4 @@ Scripts implemented so far:
 
 The aim is to write tests which should reproduce the results presented in the [PySAL tutorials](https://pysal.readthedocs.org/en/latest/users/tutorials/autocorrelation.html#moran-s-i).
 
-We are currently trying to get [a first unit test for the Moran's script](https://github.com/anitagraser/QGIS-Processing-tools/blob/master/test/test_morans.py) working.
+We are currently trying to get [a first unit test for the Moran's script](https://github.com/anitagraser/QGIS-Processing-tools/blob/master/tests/test_morans.py) working.
