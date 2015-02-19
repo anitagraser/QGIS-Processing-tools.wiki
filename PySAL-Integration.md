@@ -1,6 +1,6 @@
 Here we keep notes about developing PySAL Processing scripts.
 
-As a proof of concept and to get to know both systems, we are currently writing scripts which add PySAL functionality to Processing. In the future, it might be more convenient to create a dedicated PySAL provider with all relevant tools.
+As a proof of concept and to get to know both systems, we are currently writing scripts which add PySAL functionality to Processing. In the future, it should be more convenient to create a dedicated PySAL provider (plugin) with all relevant tools.
 
 Scripts implemented so far:
 
@@ -13,10 +13,10 @@ Scripts implemented so far:
 
 * Abstract the contiguity builder to work with OGR/QGIS data sources --> already work in progress
 * Write weights to text file for reuse
-* Output handling: Output can be spatial layer (--> load in QGIS) or numeric results (--> show as HTML in results viewer?)
-* How to structure the PySAL toolbox? - Similar to structure of other providers, e.g.
-
-![GDAL/OGR](https://underdark.files.wordpress.com/2015/02/gdal.png).
+* Output handling: Output can be spatial layer (--> load in QGIS) or numeric results (--> show as HTML in results viewer)
+* How to structure the PySAL toolbox? 
+ * Similar to structure of other providers, e.g. ![GDAL/OGR](https://underdark.files.wordpress.com/2015/02/gdal.png). 
+ * based on the [PySAL sub package structure](https://pysal.readthedocs.org/en/latest/library/index.html#sub-packages) to keep the structure easily recognizable for people used to PySAL
 
 **Testing**
 
