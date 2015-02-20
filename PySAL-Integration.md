@@ -17,6 +17,7 @@ Scripts implemented so far:
 * How to structure the PySAL toolbox? 
  * Similar to structure of other providers, e.g. ![GDAL/OGR](https://underdark.files.wordpress.com/2015/02/gdal.png). 
  * based on the [PySAL sub package structure](https://pysal.readthedocs.org/en/latest/library/index.html#sub-packages) to keep the structure easily recognizable for people used to PySAL
+* To facilitate interpretation of results, it would be nice to automatically load an appropriate style
 
 **Testing**
 
