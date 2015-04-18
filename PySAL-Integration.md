@@ -9,6 +9,10 @@ Scripts implemented so far:
 * [Moran’s I Global Autocorrelation Statistic for rates](https://github.com/anitagraser/QGIS-Processing-tools/blob/master/2.6/scripts/morans_rate.py) - [pysal.esda.moran.Moran_Rate](http://pysal.readthedocs.org/en/v1.8/library/esda/moran.html#pysal.esda.moran.Moran_Rate)
 * [Local Moran's for rates](https://github.com/anitagraser/QGIS-Processing-tools/blob/master/2.6/scripts/local_morans_rate.py) - [pysal.esda.moran.Moran_Local_Rate](http://pysal.readthedocs.org/en/v1.8/library/esda/moran.html#pysal.esda.moran.Moran_Local_Rate)
 
+**Processing tickets related to pySAL integration**
+
+* [Add a "multiple input" option for attributes and other data types](http://hub.qgis.org/issues/12599) - To integrate max-p regionalization, it would be helpful to have a way to pass a "range of columns" (in this case all the years) to the script
+
 **Implementation details to consider**
 
 * Abstract the contiguity builder to work with OGR/QGIS data sources --> already work in progress
