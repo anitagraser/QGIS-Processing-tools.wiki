@@ -11,7 +11,7 @@ Scripts implemented so far:
 
 **Processing tickets related to pySAL integration**
 
-* [Add a "multiple input" option for attributes and other data types](http://hub.qgis.org/issues/12599) - To integrate max-p regionalization, it would be helpful to have a way to pass a "range of columns" (in this case all the years) to the script
+* [[OPEN] Add a "multiple input" option for attributes and other data types](http://hub.qgis.org/issues/12599) - To integrate max-p regionalization, it would be helpful to have a way to pass a "range of columns" (in this case all the years) to the script.
 
 **Implementation details to consider**
 
