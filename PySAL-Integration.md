@@ -1,6 +1,6 @@
 Here we keep notes about developing PySAL Processing scripts.
 
-As a proof of concept and to get to know both systems, we are currently writing scripts which add PySAL functionality to Processing. In the future, it should be more convenient to create a dedicated PySAL provider (plugin) with all relevant tools.
+As a proof of concept and to get to know both systems, we are currently writing scripts which add PySAL functionality to Processing. In the future, it should be more convenient to [create a dedicated PySAL provider (plugin)](https://github.com/volaya/processing_pysal) with all relevant tools.
 
 Scripts implemented so far:
 
